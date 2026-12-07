@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+.venv-1/
+.venv-standard/
+venv/
+__pycache__/
+*.__pycache__
+chroma_db/
+chroma_store/
+.vscode/
+
